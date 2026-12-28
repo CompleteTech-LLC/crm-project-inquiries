@@ -1,12 +1,12 @@
 {
- "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
  "evidence": {
-  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
   "inputs": {
    "description": "Draft a custom CRM or Zoho integration request with a project brief, a questionnaire and an example outreach CRM.",
    "icon_sha256": "a9c37ed7dea0c4bb63230c92f86ff6088f2ddc7c222e879386061e7faf4ce76f",
    "language": null,
-   "license": null,
+   "license": "CC-BY-4.0",
    "override_sha256": "ac83f1b259598a647251a21eec96e960392d6ca17809504a2ba62a7d6d0981f9",
    "owner": "CompleteTech-LLC",
    "repo": "crm-project-inquiries",
@@ -20,7 +20,7 @@
   "missing": [],
   "outputs": {
    "README.md": {
-    "sha256": "983d58619c2fb407a2d3874b19321261c14d6c5c3c2a979890ec801fc047644e"
+    "sha256": "35d9746abcb5deb8872d1ba4349f52c3749f5ec8af38461cbc0e9b3773597441"
    },
    "assets/complete-tech.png": {
     "sha256": "eabab5675574a91c4891830088537b78645f4e4905a2c5b144ceb86fa12d9a9b"
@@ -39,12 +39,12 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "f6e0de138d123c3ade34cbb6018d8a0cde13d0bf91180d07b42b21ee6f90a601",
+ "fingerprint": "4c4cafc3ea2e5f476ab6bc6f0e6ff2f1cc37ad17f0ec9ac903cb9bfc41b64d5a",
  "inputs": {
   "description": "Draft a custom CRM or Zoho integration request with a project brief, a questionnaire and an example outreach CRM.",
   "icon_sha256": "a9c37ed7dea0c4bb63230c92f86ff6088f2ddc7c222e879386061e7faf4ce76f",
   "language": null,
-  "license": null,
+  "license": "CC-BY-4.0",
   "override_sha256": "ac83f1b259598a647251a21eec96e960392d6ca17809504a2ba62a7d6d0981f9",
   "owner": "CompleteTech-LLC",
   "repo": "crm-project-inquiries",
@@ -93,7 +93,7 @@
      "text": "Templates"
     }
    ],
-   "fingerprint": "f6e0de138d123c3ade34cbb6018d8a0cde13d0bf91180d07b42b21ee6f90a601",
+   "fingerprint": "4c4cafc3ea2e5f476ab6bc6f0e6ff2f1cc37ad17f0ec9ac903cb9bfc41b64d5a",
    "icon_source": "repo",
    "px": [
     2560,
@@ -105,18 +105,18 @@
   },
   "card.svg": {
    "bytes": 25916,
-   "fingerprint": "f6e0de138d123c3ade34cbb6018d8a0cde13d0bf91180d07b42b21ee6f90a601",
+   "fingerprint": "4c4cafc3ea2e5f476ab6bc6f0e6ff2f1cc37ad17f0ec9ac903cb9bfc41b64d5a",
    "repository_id": 1506533249,
    "sha256": "49b0024ac07ecbc5f425f8db5eb540db06dcbc654dce5ec6ae4de23baf72b4b7"
   }
  },
  "provenance": {
-  "fingerprint": "f6e0de138d123c3ade34cbb6018d8a0cde13d0bf91180d07b42b21ee6f90a601",
+  "fingerprint": "4c4cafc3ea2e5f476ab6bc6f0e6ff2f1cc37ad17f0ec9ac903cb9bfc41b64d5a",
   "first_run_at": "2026-12-28T23:11:14Z",
-  "last_changed_at": "2026-12-28T23:13:00Z",
-  "last_run_at": "2026-12-28T23:13:00Z",
+  "last_changed_at": "2026-12-28T23:48:48Z",
+  "last_run_at": "2026-12-28T23:48:48Z",
   "publisher": "CompleteTech LLC",
-  "run_count": 2,
+  "run_count": 3,
   "skill": "github-showcase-skill",
   "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
   "skill_version": "1.0.0",
