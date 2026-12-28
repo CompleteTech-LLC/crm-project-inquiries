@@ -1,0 +1,139 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Draft a custom CRM or Zoho integration request with a project brief, a questionnaire and an example outreach CRM.",
+   "icon_sha256": "a9c37ed7dea0c4bb63230c92f86ff6088f2ddc7c222e879386061e7faf4ce76f",
+   "language": null,
+   "license": null,
+   "override_sha256": "ac83f1b259598a647251a21eec96e960392d6ca17809504a2ba62a7d6d0981f9",
+   "owner": "CompleteTech-LLC",
+   "repo": "crm-project-inquiries",
+   "topics": [
+    "completetech",
+    "workspace"
+   ],
+   "type": "workspace",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "983d58619c2fb407a2d3874b19321261c14d6c5c3c2a979890ec801fc047644e"
+   },
+   "assets/complete-tech.png": {
+    "sha256": "eabab5675574a91c4891830088537b78645f4e4905a2c5b144ceb86fa12d9a9b"
+   },
+   "assets/hardware-workflow.png": {
+    "sha256": "16dee28f6dfc3783184be44b18c6f410b95e8199311742100c1f7c57a014d525"
+   },
+   "docs/images/banner.png": {
+    "sha256": "7fccd750d203631de38c22f40a5e7510f396955f0d6a0f6cc1284a6a5c6b1143"
+   },
+   "docs/images/card.svg": {
+    "sha256": "49b0024ac07ecbc5f425f8db5eb540db06dcbc654dce5ec6ae4de23baf72b4b7"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "f6e0de138d123c3ade34cbb6018d8a0cde13d0bf91180d07b42b21ee6f90a601",
+ "inputs": {
+  "description": "Draft a custom CRM or Zoho integration request with a project brief, a questionnaire and an example outreach CRM.",
+  "icon_sha256": "a9c37ed7dea0c4bb63230c92f86ff6088f2ddc7c222e879386061e7faf4ce76f",
+  "language": null,
+  "license": null,
+  "override_sha256": "ac83f1b259598a647251a21eec96e960392d6ca17809504a2ba62a7d6d0981f9",
+  "owner": "CompleteTech-LLC",
+  "repo": "crm-project-inquiries",
+  "topics": [
+   "completetech",
+   "workspace"
+  ],
+  "type": "workspace",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 116110,
+   "chips": [
+    {
+     "box": [
+      520,
+      241.5,
+      173.4,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "One-page brief"
+    },
+    {
+     "box": [
+      705.4,
+      241.5,
+      77.2,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "Zoho"
+    },
+    {
+     "box": [
+      794.7,
+      241.5,
+      129.7,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "Templates"
+    }
+   ],
+   "fingerprint": "f6e0de138d123c3ade34cbb6018d8a0cde13d0bf91180d07b42b21ee6f90a601",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1506533249,
+   "scale": 2,
+   "sha256": "7fccd750d203631de38c22f40a5e7510f396955f0d6a0f6cc1284a6a5c6b1143"
+  },
+  "card.svg": {
+   "bytes": 25916,
+   "fingerprint": "f6e0de138d123c3ade34cbb6018d8a0cde13d0bf91180d07b42b21ee6f90a601",
+   "repository_id": 1506533249,
+   "sha256": "49b0024ac07ecbc5f425f8db5eb540db06dcbc654dce5ec6ae4de23baf72b4b7"
+  }
+ },
+ "provenance": {
+  "fingerprint": "f6e0de138d123c3ade34cbb6018d8a0cde13d0bf91180d07b42b21ee6f90a601",
+  "first_run_at": "2026-12-28T23:11:14Z",
+  "last_changed_at": "2026-12-28T23:13:00Z",
+  "last_run_at": "2026-12-28T23:13:00Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 2,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/complete-tech.png",
+   "assets/hardware-workflow.png",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC/crm-project-inquiries",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
