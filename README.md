@@ -14,6 +14,7 @@
 
 <!-- showcase:badges:start -->
 ![Type Workspace](https://img.shields.io/badge/type-Workspace-005ADD)
+![License CC-BY-4.0](https://img.shields.io/badge/license-CC--BY--4.0-64748B)
 <!-- showcase:badges:end -->
 
 <!-- showcase:tagline:start -->
@@ -58,6 +59,12 @@ For this **greenfield CRM implementation**, CompleteTech built five outreach wor
 [![Illustrated handoff for a fictional hardware inquiry, from a new listing to a team member checking specifications, pricing and loan dates](assets/hardware-workflow.png)](docs/pick-your-ai.md)
 
 [Download the 12-page product tour (PDF)](https://github.com/CompleteTech-LLC/crm-project-inquiries/raw/refs/heads/main/docs/Pick-Your-AI-CRM.pdf) to follow a fictional workstation offer from the supplier’s form to the team’s notes, outreach checks and reply. You can also [explore the public forms and routing rules](docs/pick-your-ai.md).
+
+## License
+
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [`LICENSE`](LICENSE).
+Copyright (c) 2026 CompleteTech LLC. CompleteTech and Pick Your AI names and logos
+are reserved, and third-party names belong to their owners.
 
 <!-- showcase:credit:start -->
 <!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
